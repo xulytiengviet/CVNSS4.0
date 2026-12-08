@@ -71,3 +71,7 @@ CVNSS4.0 là DNA ngôn ngữ; Base27 và Trit là nền tảng toán học; Tiny
 [Hợp đồng máy đọc v1.0.0 (immutable revision)](https://github.com/xulytiengviet/TinyKk/blob/322d3dea0b97df5a0da448cdecf4a9a5ebca7b6c/specs/unified-ecosystem.v1.json) · [Registry hiện hành](https://github.com/xulytiengviet/TinyKk/blob/main/specs/unified-ecosystem.v1.json) · [Verifier](https://github.com/xulytiengviet/TinyKk/blob/main/scripts/verify_unified_ecosystem.py).
 
 Trao đổi nguyên văn CQN/UTF-8 và feature IDs có fingerprint; token IDs, trọng số, model ABI, wire formats và native ABI vẫn độc lập. Các pin và giấy phép hiện hữu giữ nguyên. Hợp đồng kiến trúc không phải bằng chứng CI, huấn luyện, hiệu năng hay tương thích runtime hoàn chỉnh.
+
+## ViCore — SDK tầng dịch vụ
+
+[ViCore](https://github.com/xulytiengviet/vicore) tái sử dụng đúng converter Audit-Safe và feature ABI TinyKk; giữ CQN, CVN, KHD và các ứng viên nhập nhằng. [Kho công nghệ dùng chung](https://github.com/xulytiengviet/TinyKk/blob/main/docs/SHARED-LIBRARY.md). JavaScript SDK/Python bridge là bản thử nghiệm, không thay thế Quốc ngữ hay quy tắc gốc.
