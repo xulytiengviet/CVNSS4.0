@@ -62,3 +62,12 @@ Mã nguồn website, giao diện và phần mềm trong kho này được phát 
 
 Phản biện có dẫn chứng, ca kiểm thử, tài liệu lịch sử và đề xuất kỹ thuật được hoan nghênh tại [GitHub Issues](https://github.com/xulytiengviet/CVNSS4.0/issues).
 
+## Unified CVNSS4.0 ecosystem — contract v1
+
+CVNSS4.0 là DNA ngôn ngữ; Base27 và Trit là nền tảng toán học; TinyKk là lõi trí tuệ cấu trúc; ViNano là nhà máy huấn luyện và chưng cất mô hình sinh; KiFa là cơ chế suy luận; Vcorplus là nền tảng dữ liệu; KokaKola là hướng phát triển compiler và native execution.
+
+**Vai trò của kho này:** DNA ngôn ngữ / linguistic DNA. Giữ quy tắc gốc và converter audit-safe; không thay đổi chính tả Quốc ngữ, không tự động chọn một cách đọc cho mã nhập nhằng. Giữ nguyên ghi công tác giả gốc.
+
+[Hợp đồng máy đọc v1.0.0 (immutable revision)](https://github.com/xulytiengviet/TinyKk/blob/322d3dea0b97df5a0da448cdecf4a9a5ebca7b6c/specs/unified-ecosystem.v1.json) · [Registry hiện hành](https://github.com/xulytiengviet/TinyKk/blob/main/specs/unified-ecosystem.v1.json) · [Verifier](https://github.com/xulytiengviet/TinyKk/blob/main/scripts/verify_unified_ecosystem.py).
+
+Trao đổi nguyên văn CQN/UTF-8 và feature IDs có fingerprint; token IDs, trọng số, model ABI, wire formats và native ABI vẫn độc lập. Các pin và giấy phép hiện hữu giữ nguyên. Hợp đồng kiến trúc không phải bằng chứng CI, huấn luyện, hiệu năng hay tương thích runtime hoàn chỉnh.
