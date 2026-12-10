@@ -7,12 +7,12 @@ Trang tư liệu và phòng thử nghiệm tương tác dành cho **Chữ VN Son
 ## Điểm nổi bật
 
 - Giao diện tiếng Việt thuần HTML/CSS/JavaScript, tối ưu máy tính và điện thoại.
-- Bảy khu vực: Trang chủ, Lịch sử, Sóng gió, Phát triển, Tương lai, Báo chí, Liên hệ.
-- Kiến trúc hệ sinh thái năm tầng: hạ tầng, dữ liệu, xử lý lõi, dịch vụ và ứng dụng.
+- Tám khu vực: Trang chủ, Lịch sử, Sóng gió, Phát triển, Phòng thử nghiệm, Tương lai, Báo chí, Liên hệ.
+- Kiến trúc điện toán thống nhất: miền thực thi, chuỗi biên dịch, lõi ngôn ngữ, hạ tầng AI, 33 repository và sáu chuẩn đề xuất (ViISA, ViABI, ViRT, ViPkg, ViTest, ViHAL).
 - Bộ chuyển đổi CVNSS4.0 `5.0.0-audit-safe` chạy trực tiếp trong trình duyệt.
 - Tự kiểm thử 23 trường hợp, lưu đồ thị ứng viên và công khai chính sách xử lý nhập nhằng.
 - Danh mục 30 nguồn báo chí có tìm kiếm và lọc theo góc tiếp cận.
-- Giao diện sáng/tối, điều hướng bàn phím, hỗ trợ giảm chuyển động.
+- Giao diện bách khoa đen trắng, liên kết xanh gạch chân, mặc định nền trắng, tùy chọn tối, điều hướng bàn phím, không hiệu ứng reveal.
 - Quy trình GitHub Pages tự động.
 
 ## Chạy tại máy
@@ -75,3 +75,7 @@ Trao đổi nguyên văn CQN/UTF-8 và feature IDs có fingerprint; token IDs, t
 ## ViCore — SDK tầng dịch vụ
 
 [ViCore](https://github.com/xulytiengviet/vicore) tái sử dụng đúng converter Audit-Safe và feature ABI TinyKk; giữ CQN, CVN, KHD và các ứng viên nhập nhằng. [Kho công nghệ dùng chung](https://github.com/xulytiengviet/TinyKk/blob/main/docs/SHARED-LIBRARY.md). JavaScript SDK/Python bridge là bản thử nghiệm, không thay thế Quốc ngữ hay quy tắc gốc.
+
+## Kiến trúc điện toán thống nhất (10/12/2026)
+
+[Phát triển](https://xulytiengviet.github.io/CVNSS4.0/#phat-trien) · [Danh mục mã nguồn](https://xulytiengviet.github.io/CVNSS4.0/#ma-nguon). ABI là hợp đồng tại ranh giới, IR/bytecode là artifact đầu vào; sáu chuẩn bổ sung là đề xuất, không phải sản phẩm đã nghiệm thu. Giữ nguyên oracle và nguồn báo chí; không thay đổi quyền tác giả.

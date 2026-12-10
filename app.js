@@ -306,7 +306,7 @@
         input.value = previousOutput || input.value;
       }
       mode = nextMode;
-      modeButtons.forEach((button) => button.classList.toggle("active", button.dataset.mode === mode));
+      modeButtons.forEach((button) => { const active = button.dataset.mode === mode; button.classList.toggle("active", active); button.setAttribute("aria-pressed", String(active)); });
       label.textContent = mode === "cqn" ? "Nhập Chữ Quốc Ngữ" : "Nhập CVNSS4.0";
       input.setAttribute("aria-label", label.textContent);
       convert();
@@ -329,17 +329,17 @@
       button.textContent = "Đã chép ✓";
       window.setTimeout(() => { button.textContent = "Sao chép"; }, 1500);
     });
-    convert();
+    setMode(mode);
   }
 
   function setupTheme() {
     const root = document.documentElement;
-    const stored = localStorage.getItem("cvnss-theme");
-    const preferredDark = window.matchMedia?.("(prefers-color-scheme: dark)").matches;
-    root.dataset.theme = stored || (preferredDark ? "dark" : "light");
+    let stored;
+    try { stored = localStorage.getItem("cvnss-theme-encyclopedia"); } catch (_) {}
+    root.dataset.theme = stored === "dark" ? "dark" : "light";
     $(".theme-toggle").addEventListener("click", () => {
       root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
-      localStorage.setItem("cvnss-theme", root.dataset.theme);
+      try { localStorage.setItem("cvnss-theme-encyclopedia", root.dataset.theme); } catch (_) {}
     });
   }
 
@@ -404,7 +404,7 @@
   function init() {
     setupTheme();
     setupNavigation();
-    setupReveal();
+    // Encyclopedia layout is visible immediately; no reveal animation.
     setupPress();
     setupConverter();
   }
